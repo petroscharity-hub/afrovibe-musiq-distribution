@@ -1,0 +1,131 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Afrovibe Musiq Distribution</title>
+<style>
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #101010;
+  color: white;
+}
+header {
+  padding: 22px 15px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #080808;
+}
+.logo { color: #ff3b30; font-size: 21px; font-weight: bold; }
+button {
+  background: #ff3b30;
+  color: white;
+  border: none;
+  padding: 11px 16px;
+  border-radius: 6px;
+  font-weight: bold;
+}
+.hero {
+  text-align: center;
+  padding: 85px 20px;
+  background: linear-gradient(135deg,#250000,#111,#300000);
+}
+h1 { font-size: 38px; margin-bottom: 15px; }
+.hero p { color: #ddd; line-height: 1.7; }
+.hero button { margin-top: 20px; }
+section { padding: 40px 20px; text-align: center; }
+.features {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 15px;
+}
+.feature {
+  background: #202020;
+  padding: 25px;
+  border-radius: 10px;
+}
+.feature h3 { color: #ff5148; }
+footer {
+  background: #080808;
+  text-align: center;
+  padding: 25px;
+  color: #aaa;
+}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="logo">AFROVIBE</div>
+  <button onclick="changeLanguage()" id="langBtn">Setswana</button>
+</header>
+
+<div class="hero">
+  <h1 id="heading">Your Music. Your World.</h1>
+  <p id="intro">Distribute your music to the world.
+  Reach new fans and grow your music career with Afrovibe.</p>
+  <button onclick="alert('Artist registration coming soon!')"
+  id="joinBtn">Join Afrovibe</button>
+</div>
+
+<section>
+  <h2 id="services">What We Offer</h2>
+  <div class="features">
+    <div class="feature">
+      <h3 id="f1">Global Distribution</h3>
+      <p id="p1">Share your music with listeners around the world.</p>
+    </div>
+    <div class="feature">
+      <h3 id="f2">Artist Growth</h3>
+      <p id="p2">Build your music career and reach more fans.</p>
+    </div>
+    <div class="feature">
+      <h3 id="f3">African Music</h3>
+      <p id="p3">Helping African talent reach the global stage.</p>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <p>© 2026 Afrovibe Musiq Distribution</p>
+  <p id="tagline">Africa's Music. The World's Stage.</p>
+</footer>
+
+<script>
+let english = true;
+function changeLanguage() {
+  english = !english;
+  document.getElementById("langBtn").innerText =
+    english ? "Setswana" : "English";
+  document.getElementById("heading").innerText =
+    english ? "Your Music. Your World." : "Mmino wa Gago. Lefatshe la Gago.";
+  document.getElementById("intro").innerText =
+    english ? "Distribute your music to the world. Reach new fans and grow your music career with Afrovibe."
+    : "Phatlalatsa mmino wa gago mo lefatsheng. Fitlhelela bareetsi ba basha mme o godise tiro ya gago ya mmino ka Afrovibe.";
+  document.getElementById("joinBtn").innerText =
+    english ? "Join Afrovibe" : "Nna karolo ya Afrovibe";
+  document.getElementById("services").innerText =
+    english ? "What We Offer" : "Se re se Tlamelang";
+  document.getElementById("f1").innerText =
+    english ? "Global Distribution" : "Phatlalatso ya Lefatshe";
+  document.getElementById("p1").innerText =
+    english ? "Share your music with listeners around the world." : "Abelana mmino wa gago le bareetsi mo lefatsheng.";
+  document.getElementById("f2").innerText =
+    english ? "Artist Growth" : "Kgolo ya Baopedi";
+  document.getElementById("p2").innerText =
+    english ? "Build your music career and reach more fans." : "Godisa tiro ya gago ya mmino mme o fitlhelele balatedi ba bantsi.";
+  document.getElementById("f3").innerText =
+    english ? "African Music" : "Mmino wa Aforika";
+  document.getElementById("p3").innerText =
+    english ? "Helping African talent reach the global stage." : "Re thusa talente ya Aforika go fitlhelela lefatshe.";
+  document.getElementById("tagline").innerText =
+    english ? "Africa's Music. The World's Stage." : "Mmino wa Aforika. Serala sa Lefatshe.";
+}
+</script>
+
+</body>
+</html>
